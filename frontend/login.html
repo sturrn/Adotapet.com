@@ -1,13 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Meu Site</title>
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -32,19 +31,12 @@
             <h1>Login</h1>
 
             <p>Entre na sua conta</p>
-
-            <form id="loginForm">
-
-                <label for="email">E-mail</label>
-                <input type="email" id="email" placeholder="Digite seu e-mail" required>
-
-                <label for="senha">Senha</label>
-                <input type="password" id="senha" placeholder="Digite sua senha" required>
-
+          <form id="login-form">
+                <input type="email" id="email" required placeholder="Digite seu email...">
+                <input type="password" id="senha" required placeholder="Senha...">
                 <button type="submit">Entrar</button>
+                 <p id="mensagem"></p>
             </form>
-
-            <p id="mensagem"></p>
 
             <p>
                 Ainda não tem uma conta?
@@ -67,11 +59,13 @@
         </div>
     </section>
 
-    <script src="script.js"></script>
+    <script src="JS/script.js"></script>
+    <script src="JS/login.js"></script>
+    <script src="JS/api.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-    <script src="animacao.js"></script>
+    <script src="JS/animacao.js"></script>
 
 </body>
 
