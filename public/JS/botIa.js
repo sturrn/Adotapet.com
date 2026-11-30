@@ -1,37 +1,45 @@
-const chat = document.getElementById("formChat")
-const mensagens = document.getElementById("mensagens")
- 
-chat.addEventListener("submit", async function (e) {
-    e.preventDefault();
-    const texto = document.getElementById("mensagem").value.trim();
-    if (texto === "") {return}
-    mensagens.innerHTML += `<div class="msg-usuario">
-    ${texto.replace(/&/g, "&amp;")
-        .replace(/>/g, "&lt;")
-        .replace(/</g, "&gt;")}
-        </div>`
-        texto.value = ""
- 
+const chat = document.getElementById("formChat");
+const campoMensagem = document.getElementById("mensagem");
+const mensagens = document.getElementById("mensagens");
+
+if (chat && campoMensagem && mensagens) {
+    function adicionarMensagem(classe, texto) {
+        const mensagem = document.createElement("div");
+        mensagem.className = classe;
+        mensagem.textContent = texto;
+        mensagens.appendChild(mensagem);
+    }
+
+    chat.addEventListener("submit", async (evento) => {
+        evento.preventDefault();
+
+        const texto = campoMensagem.value.trim();
+        if (!texto) {
+            return;
+        }
+
+        adicionarMensagem("msg-usuario", texto);
+        campoMensagem.value = "";
+
         try {
             const resposta = await fetch("/api/chat", {
                 method: "POST",
-                headers: {"Content-Type": "application/json"},
-                body: JSON.stringify({mensagem: texto})
-            })
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ mensagem: texto })
+            });
             const dados = await resposta.json();
-            if(!resposta.ok) {
-                throw new Error(dados.erro)
+            if (!resposta.ok) {
+                throw new Error(dados.erro || "Não foi possível enviar a mensagem.");
             }
-            mensagens.innerHTML += `
-            <div class="mensagem-bot">
-            ${dados.resposta}
-            </div>
-            `
+
+            adicionarMensagem("mensagem-bot", dados.resposta);
         } catch (erro) {
-            mensagens.innerHTML += `
-            <div class="mensagem-bot">
-            ${erro.message}
-            </div>`
+            adicionarMensagem(
+                "mensagem-bot",
+                erro.message || "Não foi possível conectar ao chatbot."
+            );
+        } finally {
+            mensagens.scrollTop = mensagens.scrollHeight;
         }
-        mensagens.scrollTop = mensagens.scrollHeight;
-})
+    });
+}

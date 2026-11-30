@@ -246,4 +246,5 @@
     color: var(--on-primary);
     font-weight: 800;
     box-shadow: 0 4px 0 var(--primary-dark);
+    height: 50px;
 }

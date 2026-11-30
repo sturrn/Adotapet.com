@@ -1474,6 +1474,12 @@ body>p {
         min-height: 350px;
     }
 
+    .foto-card-animal {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
     .caixas {
         min-height: 180px;
     }
