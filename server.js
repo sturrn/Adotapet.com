@@ -7,7 +7,7 @@ const cloudinary = require('cloudinary').v2;
 const bodyParser = require('body-parser');
 
 
-require("dotenv").config({ path: require("node:path").join(__dirname, "..", ".env") });
+require("dotenv").config({ path: require("node:path").join(__dirname,".env") });
 const app = express();
 app.set("trust proxy", 1)
 
