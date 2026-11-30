@@ -34,7 +34,6 @@
 }
 
 .pagina-admin #login::before {
-    content: "🐶 🐱";
     display: block;
     margin-bottom: 6px;
     font-size: 34px;
@@ -221,4 +220,28 @@
     .pagina-admin .botoes {
         flex-direction: column;
     }
+}
+
+#h3maldito {
+    text-align: center;
+    font-size: 22px;
+
+}
+
+#idid {
+    border: 0;
+    border-radius: 999px;
+    background: var(--primary);
+    background-image: initial;
+    background-position-x: initial;
+    background-position-y: initial;
+    background-size: initial;
+    background-repeat: initial;
+    background-attachment: initial;
+    background-origin: initial;
+    background-clip: initial;
+    background-color: rgb(255, 157, 134);
+    color: var(--on-primary);
+    font-weight: 800;
+    box-shadow: 0 4px 0 var(--primary-dark);
 }
