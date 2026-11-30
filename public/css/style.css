@@ -1167,8 +1167,15 @@ body>p {
     background: var(--accent2);
 }
 
+@media (max-width: 900px) {
+    .carrossel {
+        --visiveis: 2;
+    }
+}
+
 @media (max-width: 600px) {
     .carrossel {
+        --visiveis: 1;
         --espaco-bolinhas: 46px;
         margin: 20px auto 6px;
         border-radius: 22px;

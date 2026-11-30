@@ -9,11 +9,8 @@
         return;
     }
 
-    const visiveisPadrao = parseInt(
-        getComputedStyle(carrossel).getPropertyValue('--visiveis'),
-        10
-    ) || 3;
-    let visiveis = visiveisPadrao;
+    let visiveis = 0;
+    let totalSlides = 0;
     let indiceMaximo = 0;
     let indiceAtual = 0;
     let pontos = [];
@@ -36,11 +33,20 @@
         containerIndicadores.replaceChildren();
     }
 
-    function configurarControles(totalSlides) {
-        visiveis = Math.min(visiveisPadrao, totalSlides);
-        carrossel.style.setProperty('--visiveis', visiveis);
+    function configurarControles(quantidadeSlides) {
+        const visiveisCss = parseInt(
+            getComputedStyle(carrossel).getPropertyValue('--visiveis'),
+            10
+        ) || 3;
+        const novosVisiveis = Math.min(visiveisCss, quantidadeSlides);
+        if (totalSlides === quantidadeSlides && visiveis === novosVisiveis) {
+            return;
+        }
+
+        totalSlides = quantidadeSlides;
+        visiveis = novosVisiveis;
         indiceMaximo = Math.max(totalSlides - visiveis, 0);
-        indiceAtual = 0;
+        indiceAtual = Math.min(indiceAtual, indiceMaximo);
         pontos = [];
         containerIndicadores.replaceChildren();
 
@@ -71,6 +77,12 @@
     btnAnterior.addEventListener('click', () => {
         indiceAtual = indiceAtual <= 0 ? indiceMaximo : indiceAtual - 1;
         atualizarCarrossel();
+    });
+
+    window.addEventListener('resize', () => {
+        if (totalSlides > 0) {
+            configurarControles(totalSlides);
+        }
     });
 
     async function carregarAnimaisRecentes() {

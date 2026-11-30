@@ -1,5 +1,11 @@
 /* Páginas do administrador: admin.html (login) e adminLogado.html (painel) */
 
+.pagina-admin {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
 .pagina-admin header>p,
 .pagina-admin header>nav {
     margin-left: auto;
@@ -11,6 +17,7 @@
 }
 
 .pagina-admin main {
+    flex: 1 0 auto;
     width: min(92%, 1100px);
     margin: 0 auto 50px;
 }
