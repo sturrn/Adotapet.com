@@ -92,7 +92,7 @@ app.use(express.static(require('path').join(__dirname, '..', 'frontend')));
 const dbConfig = mysql2.createPool({
     host: process.env.DB_HOST || 'localhost',
     user: process.env.DB_USER || 'root',
-    port: Number(process.env.DB_PORT || 3306),
+    port: Number(process.env.DB_PORT || 3000),
     password: process.env.DB_PASSWORD || '',
     database: process.env.DB_NAME || 'AdotaPet',
     ssl: ssl,
