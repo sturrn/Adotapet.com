@@ -87,7 +87,7 @@ app.use(["/adminLogado.html", "/JS/adminLogado.js"], (req, res, next) => {
     next();
 });
 
-app.use(express.static(require('path').join(__dirname, '..', 'frontend')));
+app.use(express.static(require('path').join(__dirname, 'public')));
 
 const dbConfig = mysql2.createPool({
     host: process.env.DB_HOST || 'localhost',
