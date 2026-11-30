@@ -24,6 +24,18 @@ const ssl = process.env.DB_SSL_CA
 
 app.use(express.json());
 app.use(bodyParser.json());
+
+function urlApiPython(caminho) {
+    const urlBase = process.env.PYTHON_API_URL ||
+        (process.env.RENDER || process.env.NODE_ENV === "production"
+            ? ""
+            : "http://127.0.0.1:5001");
+    if (!urlBase) {
+        throw new Error("Configure PYTHON_API_URL com a URL do serviço Python.");
+    }
+    return `${urlBase.replace(/\/+$/, "")}${caminho}`;
+}
+
 const tiposImagemPermitidos = new Set(["image/jpeg", "image/png", "image/webp", "image/gif"]);
 const upload = multer({
     storage: multer.memoryStorage(),
@@ -884,13 +896,14 @@ app.get("/api/graficos", exigirAdmin, async (req, res) => {
             "SELECT nome_animal, especie, raca, sexo, idade, porte, cor, cidade, estado, telefone, status FROM dados_animais"
         );
 
-        const resposta = await fetch("http://127.0.0.1:5001/graficos", {
+        const resposta = await fetch(urlApiPython("/graficos"), {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ dados_animais })
         })
         if (!resposta.ok) {
-            throw new Error("Erro ao gerar gráficos")
+            const detalhe = await resposta.text();
+            throw new Error(`O serviço Python respondeu ${resposta.status}: ${detalhe}`);
         }
         const imagem = Buffer.from(await resposta.arrayBuffer())
         res.setHeader("Content-Type", "image/png")
@@ -911,7 +924,7 @@ app.post("/api/chat", async (req,res)=> {
         if(typeof mensagem != "string" || !mensagem.trim()){
             return res.status(400).json({erro: "digite uma mensagem"})
         }
-        const respostaPy = await fetch("http://127.0.0.1:5001/chat", {
+        const respostaPy = await fetch(urlApiPython("/chat"), {
             method: "POST",
             headers: {"Content-Type": "application/json"},
             body :  JSON.stringify({mensagem}),
