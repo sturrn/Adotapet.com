@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,9 +11,9 @@
 </head>
 
 <body>
-    
 
-      <header>
+
+    <header>
         <div>
             <h1>🐾Audota<span>.Miau</span></h1>
         </div>
@@ -27,7 +28,7 @@
         </nav>
 
         <button id="modoEscuro">Mudar Tema</button>
-        
+
     </header>
     <main>
         <section id="hero">
@@ -35,7 +36,7 @@
                 <h2 id="titulo2">
                     Encontre um novo
                     <span>melhor amigo.</span>
-               </h2>
+                </h2>
                 <p>
                     Dê uma segunda chance a um animal que precisa de um lar.
                     No Audota.Miau, você encontra cães e gatos esperando por
@@ -101,6 +102,29 @@
 
         </section>
 
+        <section id="container2">
+
+            <h2 id="titulo3">Animais Adicionados<span>Recentemente</span></h2>
+
+            <div class="carrossel" role="region" aria-label="Animais adicionados recentemente">
+
+                <div class="slides" aria-live="polite">
+                    <p class="estado-carrossel">Carregando os animais mais recentes...</p>
+                </div>
+
+
+                <button type="button" class="seta anterior" aria-label="Slide anterior" hidden>&#10094;</button>
+                <button type="button" class="seta proximo" aria-label="Próximo slide" hidden>&#10095;</button>
+
+
+                <div class="indicadores"></div>
+            </div>
+
+            <button class="btn" id="ver-mais">Ver mais</button>
+
+        </section>
+
+
     </main>
 
 
@@ -145,7 +169,7 @@
             </div>
 
 
-            <div class="rodape-coluna"> 
+            <div class="rodape-coluna">
 
                 <h3>Siga o Audota.Miau</h3>
 
@@ -158,13 +182,13 @@
         </div>
 
     </footer>
- 
-   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
     <script src="JS/animacao.js"></script>
     <script src="JS/script.js"></script>
-
+    <script src="JS/slider.js"></script>
 
 
 </body>
