@@ -230,7 +230,7 @@ function criarToken(usuarioId, segundos = 7 * 24 * 60 * 60) {
         exp: Math.floor(Date.now() / 1000) + segundos
     })).toString("base64url");
     const assinatura = crypto.createHmac("sha256", segredo).update(payload).digest("base64url");
-    return `${ payload }.${ assinatura } `;
+    return `${payload}.${assinatura}`;
 }
 
 function lerSessao(token) {
