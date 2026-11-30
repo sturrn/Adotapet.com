@@ -211,7 +211,7 @@ frases = [
 ]
 
 intencoes = (
-    "saudacao","saudacao","saudacao","saudacao","saudacao","saudacao","saudacao","saudacao",
+    "saudacao","saudacao","saudacao","saudacao","saudacao","saudacao","saudacao","saudacao","saudacao",
 
     "sobre_site","sobre_site","sobre_site","sobre_site","sobre_site","sobre_site","sobre_site","sobre_site",
     
@@ -237,7 +237,13 @@ intencoes = (
     
 )
 
-df = pd.DataFrame({"frase": frases, "intencao":intencoes})
+if len(frases) != len(intencoes):
+    raise ValueError(
+        f"O conjunto de treinamento está desbalanceado: "
+        f"{len(frases)} frases e {len(intencoes)} intenções."
+    )
+
+df = pd.DataFrame({"frase": frases, "intencao": intencoes})
 
 X_treino, X_teste, y_treino, y_teste = train_test_split(
     df["frase"],
