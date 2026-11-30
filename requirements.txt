@@ -1,0 +1,6 @@
+Flask
+python-dotenv
+matplotlib
+pandas
+scikit-learn
+gunicorn

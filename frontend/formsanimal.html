@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>formulario</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html">Voltar</a>
+  </nav>
+
+  <main class="cadastro-main">
+
+    <section class="titulo">
+
+      <h1>Cadastro de Animais</h1>
+
+      <form id="formulario">
+
+        <label for="nomeAnimal">Nome do Animal:</label>
+        <input type="text" id="nomeAnimal" placeholder="Digite o nome do animal..." maxlength="45" required>
+
+        <label for="idade">Idade do Animal:</label>
+        <input type="number" id="idade" placeholder="Digite a idade..." min="0" required>
+
+        <label for="especie">Tipo do Animal:</label>
+        <select id="especie" name="especie" required>
+          <option value="" selected disabled>Selecione uma espécie...</option>
+          <option value="Gato">Gato</option>
+          <option value="Cachorro">Cachorro</option>
+        </select>
+
+        <label for="raca">Raça do Animal:</label>
+        <input type="text" id="raca" placeholder="Digite a raça do animal..." required maxlength="50">
+
+        <label for="sexo">Sexo do Animal:</label>
+        <select id="sexo" name="sexo" required>
+          <option value="" selected disabled>Selecione o sexo...</option>
+          <option value="Masculino">Masculino</option>
+          <option value="Feminino">Feminino</option>
+        </select>
+
+        <label for="porte">Porte do Animal:</label>
+        <select id="porte" name="porte" required>
+          <option value="" selected disabled>Selecione o porte...</option>
+          <option value="Pequeno">Pequeno</option>
+          <option value="Medio">Médio</option>
+          <option value="Grande">Grande</option>
+        </select>
+
+        <label for="cor">Cor do Animal:</label>
+        <input type="text" id="cor" placeholder="Digite a cor..." maxlength="35">
+
+        <label for="pelagem">Pelagem do Animal:</label>
+        <input type="text" id="pelagem" placeholder="Digite a pelagem..." maxlength="35">
+
+        <label for="fotoAnimal">Foto do Animal (opcional):</label>
+        <input type="file" id="fotoAnimal" name="foto" accept="image/jpeg,image/png,image/webp,image/gif">
+        <small>JPG, PNG, WEBP ou GIF; até 5 MB.</small>
+        <img id="previewFotoAnimal" class="preview-foto-animal" alt="Prévia da foto do animal" hidden>
+
+        <label for="cidade">Cidade do Animal:</label>
+        <input type="text" id="cidade" placeholder="Digite a cidade..." maxlength="35" required>
+
+        <label for="estado">Estado do Animal:</label>
+        <select id="estado" name="estado">
+          <option value="">Selecione o estado...</option>
+          <option value="AC">AC - Acre</option>
+          <option value="AL">AL - Alagoas</option>
+          <option value="AP">AP - Amapá</option>
+          <option value="AM">AM - Amazonas</option>
+          <option value="BA">BA - Bahia</option>
+          <option value="CE">CE - Ceará</option>
+          <option value="DF">DF - Distrito Federal</option>
+          <option value="ES">ES - Espírito Santo</option>
+          <option value="GO">GO - Goiás</option>
+          <option value="MA">MA - Maranhão</option>
+          <option value="MT">MT - Mato Grosso</option>
+          <option value="MS">MS - Mato Grosso do Sul</option>
+          <option value="MG">MG - Minas Gerais</option>
+          <option value="PA">PA - Pará</option>
+          <option value="PB">PB - Paraíba</option>
+          <option value="PR">PR - Paraná</option>
+          <option value="PE">PE - Pernambuco</option>
+          <option value="PI">PI - Piauí</option>
+          <option value="RJ">RJ - Rio de Janeiro</option>
+          <option value="RN">RN - Rio Grande do Norte</option>
+          <option value="RS">RS - Rio Grande do Sul</option>
+          <option value="RO">RO - Rondônia</option>
+          <option value="RR">RR - Roraima</option>
+          <option value="SC">SC - Santa Catarina</option>
+          <option value="SP">SP - São Paulo</option>
+          <option value="SE">SE - Sergipe</option>
+          <option value="TO">TO - Tocantins</option>
+        </select>
+
+        <button type="submit">Enviar</button>
+
+      </form>
+
+    </section>
+
+  </main>
+  <script src="JS/script.js"></script>
+
+
+</body>
+
+</html>

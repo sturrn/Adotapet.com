@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Perfil</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/perfil.css">
+</head>
+<body>
+<header>
+    <h1>🐾Audota<span>.Miau</span></h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="animais.html">Animais</a>
+        <a class="header-perfil" href="perfil.html">Perfil</a>
+    </nav>
+    <button id="modoEscuro">Mudar Tema</button>
+</header>
+<main class="perfil-container">
+    <section class="perfil-card">
+        <div class="foto-perfil" id="fotoPerfil" aria-label="Foto padrão do usuário">👤</div>
+        <h2 id="nomeUsuario">Carregando...</h2>
+        <p id="emailUsuario"></p>
+        <section class="telefone-perfil" aria-labelledby="tituloTelefone">
+            <div class="telefone-perfil-titulo">
+                <span aria-hidden="true">☎</span>
+                <h3 id="tituloTelefone">Telefone de contato</h3>
+            </div>
+            <p id="telefoneAtual"></p>
+            <form id="telefoneForm">
+                <label for="telefoneUsuario">Atualize seu número</label>
+                <input type="tel" id="telefoneUsuario" name="telefone" placeholder="DDD + número" autocomplete="tel" required>
+                <small>Esse número será exibido nos seus anúncios.</small>
+                <button type="submit">Salvar telefone</button>
+                <p id="mensagemTelefone" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+        <button id="sairConta">Sair da conta</button>
+    </section>
+    <section class="estatisticas">
+        <h2>Meu resumo</h2>
+        <div class="estatistica-card">
+            <h3 id="totalAnimais">0</h3>
+            <p>Animais cadastrados</p>
+        </div>
+
+        <div class="estatistica-bot">
+            <h3 id="botIA">Converse com o AuAu bot</h3>
+            <a href="botIA.html" id="aBot">Iniciar conversa</a>
+        </div>
+
+    </section>
+    <section class="meus-animais">
+        <h2>Meus animais cadastrados</h2>
+        <div id="listaAnimais">
+            Carregando animais...
+        </div>
+        <a href="formsanimal.html" class="botao-adicionar">
+            + Cadastrar animal
+        </a>
+    </section>
+</main>
+<script src="JS/api.js"></script>
+<script src="JS/perfil.js"></script>
+<script src="JS/script.js"></script>
+
+</body>
+</html>

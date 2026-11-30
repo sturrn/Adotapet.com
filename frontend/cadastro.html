@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Cadastro</title>
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>🐾Audota<span>.Miau</span></h1>
+
+        </div>
+        <nav>
+            <a href="index.html">Voltar</a>
+            <a class="header-perfil" href="perfil.html">Perfil</a>
+        </nav>
+        
+        <button id="modoEscuro">Mudar Tema</button>
+    </header>
+
+    <div id="miau">MIAU!!</div>
+
+    
+    <main class="cadastro-main">
+        <h1>Cadastre-se aqui!!</h1>
+        <section id="forms">
+        <form id="cadastroForm">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="digite seu nome:" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="digite seu email:" required>
+        <label for="telefone">Telefone para contato:</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="DDD + número (ex: 11999999999)" autocomplete="tel" required>
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha" placeholder="digite sua senha:" required>
+         <label for="confirmSenha">Confirmar senha:</label>
+         <input type="password" id="confirmSenha" name="confirmSenha" placeholder="confirma sua senha:" required>
+         <button id="botaoCadastro">Enviar Formulário</button>
+            <p id="mensagemCadastro" role="status" aria-live="polite"></p>
+            <p>Já tem uma conta?<a href="login.html">Faça login</a>  </p>
+            </form>
+        </section>
+
+    </main>
+
+    <div id="auau">AU AU!</div>
+
+    
+    <section class="letreiro-cadastro">
+        <div class="linha linha1">
+            <span>🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾</span>
+            <span>🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾</span>
+            <span>🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾 🐾</span>
+        </div>
+    </section>
+
+    <script src="JS/script.js"></script>
+    <script src="JS/cadastro.js"></script>
+    <script src="JS/api.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="JS/animacao.js"></script>
+</body>
+
+</html>

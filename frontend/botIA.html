@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetBot</title>
+    <link rel="stylesheet" href="css/bot.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+    <h1>🐾Audota<span>.Miau</span></h1>
+    <nav>
+        <a class="header-perfil" href="perfil.html">voltar Para o perfil</a>
+    </nav>
+    <button id="modoEscuro">Mudar Tema</button>
+</header>
+
+    <header>
+        <h1>AUAU Bot</h1>
+        <p>Assistente virtual do Audota.Miau</p>
+    </header>
+    <main>
+        <section class="chat">
+            <div class="mensagens" id="mensagens">
+                <div class="mensagem bot">
+                    Olá! Sou o AUAU Bot!
+                    Como posso ajudar você?
+                </div>
+            </div>
+            <form id="formChat">
+                <input
+                    type="text" id="mensagem" placeholder="Digite sua mensagem..." autocomplete="off" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+    <script src="js/botIa.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

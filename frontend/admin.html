@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="pagina-admin">
+    <header>
+        <h1>🐾 Audota<span>.Miau</span></h1>
+        <nav>
+            <a href="index.html">Voltar</a>
+            <a class="header-perfil" href="perfil.html">Perfil</a>
+        </nav>
+        <button id="modoEscuro">Modo escuro</button>
+    </header>
+
+    <main>
+        <section id="login">
+            <h2>Login do administrador</h2>
+            <p>Entre para cuidar dos animais cadastrados</p>
+            <form id="formlogin">
+                <label for="usuario">Usuário:</label>
+                <input type="text" id="usuario" placeholder="Escreva o seu usuário" autocomplete="username" required>
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" placeholder="Escreva sua senha" autocomplete="current-password" required>
+                <button type="submit">Entrar</button>
+            </form>
+            <p id="mensagem" role="alert"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Todos os direitos reservados. 2026</p>
+    </footer>
+
+    <script src="JS/admin.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Painel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="pagina-admin">
+    <header>
+        <h1>🐾 Audota<span>.Miau</span></h1>
+        <p>Painel do administrador</p>
+        <nav>
+            <a href="index.html">Ver o site</a>
+        </nav>
+        <button id="modoEscuro">Modo escuro</button>
+        <button type="button" id="sair">Sair</button>
+    </header>
+
+    <main>
+        <section id="painel">
+            <h3>Animais cadastrados</h3>
+            <div id="listaanimais"></div>
+            <section class="botoes">
+                <button data-consultas="idade">Listar por idade</button>
+                <button data-consultas="ordem_alfabetica">Listar por ordem alfabética (A-Z)</button>
+                <button data-consultas="ordenados">Listar por nome (Z-A)</button>
+                <button data-consultas="estados">Listar por estado</button>
+                <button data-consultas="porte">Listar por porte</button>
+            </section>
+
+            <section>
+                <h2>Gráficos</h2>
+                <img id="grafico" src="/api/graficos" alt="Gráficos">
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>Todos os direitos reservados. 2026</p>
+    </footer>
+
+    <script src="JS/adminLogado.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

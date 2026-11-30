@@ -1,0 +1,284 @@
+.perfil-container {
+    width: min(92%, 1000px);
+    margin: 0 auto 60px;
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) minmax(220px, 1fr);
+    gap: 22px;
+}
+
+.perfil-card,
+.estatisticas,
+.meus-animais {
+    padding: 28px;
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 32px;
+    box-shadow: var(--shadow);
+}
+
+.perfil-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.foto-perfil {
+    width: 112px;
+    height: 112px;
+    margin-bottom: 16px;
+    display: grid;
+    place-items: center;
+    background: var(--soft);
+    border: 4px solid var(--primary);
+    border-radius: 50%;
+    font-size: 58px;
+}
+
+.perfil-card h2,
+.estatisticas h2,
+.meus-animais h2 {
+    margin-bottom: 12px;
+    color: var(--cream);
+    font-family: var(--fonte-titulo);
+}
+
+.perfil-card p {
+    margin-bottom: 18px;
+}
+
+.telefone-perfil {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 4px 0 20px;
+    padding: 18px;
+    border: 2px solid var(--border);
+    border-radius: 24px;
+    background: var(--surface2);
+    text-align: left;
+}
+
+.telefone-perfil-titulo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 10px;
+    color: var(--accent);
+}
+
+.telefone-perfil-titulo span {
+    font-size: 22px;
+}
+
+.telefone-perfil-titulo h3 {
+    margin: 0;
+    color: var(--cream);
+    font-family: var(--fonte-titulo);
+}
+
+#telefoneAtual {
+    margin: 0 0 14px;
+    color: var(--cream);
+    font-size: 14px;
+}
+
+#telefoneForm {
+    display: grid;
+    gap: 8px;
+}
+
+#telefoneForm label {
+    color: var(--cream);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#telefoneUsuario {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 14px;
+    border: 2px solid var(--borda-input);
+    border-radius: 14px;
+    background: var(--input);
+    color: var(--cream);
+    font: inherit;
+}
+
+#telefoneUsuario:focus {
+    border-color: var(--primary);
+    outline: 0;
+    box-shadow: 0 0 0 4px var(--focus);
+}
+
+#telefoneForm small {
+    color: var(--cream);
+    font-size: 12px;
+    opacity: .8;
+}
+
+#telefoneForm button {
+    margin-top: 4px;
+    padding: 11px 16px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--primary);
+    color: var(--on-primary);
+    font-weight: 800;
+    box-shadow: 0 4px 0 var(--primary-dark);
+    cursor: pointer;
+    transition: background-color .2s ease, transform .2s ease;
+}
+
+#telefoneForm button:hover {
+    background: var(--accent2);
+    color: var(--on-accent2);
+    transform: translateY(-1px);
+}
+
+#telefoneForm button:disabled {
+    cursor: wait;
+    opacity: .7;
+    transform: none;
+}
+
+#mensagemTelefone {
+    min-height: 18px;
+    margin: 0;
+    color: var(--erro);
+    font-size: 13px;
+}
+
+#sairConta,
+.botao-adicionar {
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--primary);
+    color: var(--on-primary);
+    font-weight: 800;
+    box-shadow: 0 4px 0 var(--primary-dark);
+}
+
+#sairConta:hover,
+.botao-adicionar:hover {
+    background: var(--accent2);
+    color: var(--on-accent2);
+}
+
+.estatisticas {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.estatistica-card {
+    padding: 18px;
+    background: var(--butter);
+    border-radius: 24px;
+    text-align: center;
+}
+
+.estatistica-card h3 {
+    color: var(--accent);
+    font-size: 32px;
+}
+
+.meus-animais {
+    grid-column: 1 / -1;
+}
+
+#listaAnimais {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin: 18px 0;
+}
+
+.animal-perfil {
+    padding: 18px;
+    background: var(--surface2);
+    border: 2px solid var(--border);
+    border-radius: 24px;
+}
+
+.animal-perfil h3 {
+    margin-bottom: 8px;
+    color: var(--accent);
+}
+
+.animal-perfil p {
+    margin: 4px 0;
+}
+
+.excluir-animal {
+    margin-top: 12px;
+    padding: 9px 13px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--perigo);
+    color: #fff;
+    font-weight: 800;
+}
+
+.excluir-animal:hover {
+    background: #b02f45;
+}
+
+.excluir-animal:disabled {
+    cursor: wait;
+    opacity: .7;
+}
+
+.botao-adicionar {
+    display: inline-block;
+    margin-top: 6px;
+}
+
+.estatistica-bot {
+    width: 200px;
+    height: 200px;
+    margin-top: 30px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    justify-self: center;
+    align-self: center;
+    background-color: var(--primary);
+    color: var(--on-primary);
+    border: 6px solid var(--surface);
+    border-radius: 50%;
+    box-shadow: 0 8px 0 var(--primary-dark);
+    transition: .2s;
+}
+
+.estatistica-bot:hover {
+    background-color: var(--accent2);
+    color: var(--on-accent2);
+    transform: translateY(-3px);
+}
+
+
+#botIA{
+    font-size: 18px;
+    
+}
+
+@media (max-width: 600px) {
+    .perfil-container {
+        grid-template-columns: 1fr;
+    }
+
+    .meus-animais {
+        grid-column: auto;
+    }
+
+    .perfil-card,
+    .estatisticas,
+    .meus-animais {
+        padding: 22px;
+    }
+}

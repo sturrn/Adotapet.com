@@ -1,0 +1,224 @@
+/* Páginas do administrador: admin.html (login) e adminLogado.html (painel) */
+
+.pagina-admin header>p,
+.pagina-admin header>nav {
+    margin-left: auto;
+}
+
+.pagina-admin header>p+nav,
+.pagina-admin header button {
+    margin-left: 0;
+}
+
+.pagina-admin main {
+    width: min(92%, 1100px);
+    margin: 0 auto 50px;
+}
+
+.pagina-admin main>section {
+    margin-bottom: 24px;
+    padding: 26px;
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 32px;
+    box-shadow: var(--shadow);
+}
+
+/* ---------- login ---------- */
+
+.pagina-admin #login {
+    width: min(100%, 460px);
+    margin: 40px auto;
+    padding: 36px 32px;
+    text-align: center;
+}
+
+.pagina-admin #login::before {
+    content: "🐶 🐱";
+    display: block;
+    margin-bottom: 6px;
+    font-size: 34px;
+}
+
+.pagina-admin #login h2 {
+    margin-bottom: 8px;
+    color: var(--accent);
+    font-family: var(--fonte-titulo);
+}
+
+.pagina-admin #formlogin {
+    margin-top: 14px;
+    text-align: left;
+}
+
+.pagina-admin #formlogin label {
+    display: block;
+    margin: 12px 0 5px;
+    color: var(--cream);
+    font-weight: 700;
+}
+
+.pagina-admin #formlogin input {
+    width: 100%;
+    padding: 13px 16px;
+    border: 2px solid var(--borda-input);
+    border-radius: 16px;
+    background: var(--input);
+    color: var(--cream);
+    font: inherit;
+}
+
+.pagina-admin #formlogin input:focus {
+    border-color: var(--primary);
+    outline: 0;
+    box-shadow: 0 0 0 4px var(--focus);
+}
+
+.pagina-admin #formlogin button {
+    width: 100%;
+    margin: 18px 0 0;
+}
+
+.pagina-admin #mensagem {
+    min-height: 24px;
+    margin-top: 12px;
+    color: var(--erro);
+    font-weight: 700;
+}
+
+/* ---------- painel ---------- */
+
+.pagina-admin #painel h2,
+.pagina-admin #painel>h3 {
+    margin-bottom: 18px;
+    color: var(--accent);
+    font-family: var(--fonte-titulo);
+}
+
+.pagina-admin #listaanimais {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.pagina-admin #listaanimais article {
+    padding: 20px;
+    background: var(--surface2);
+    border: 2px solid var(--border);
+    border-radius: 24px;
+}
+
+.pagina-admin #listaanimais h3 {
+    margin-bottom: 8px;
+    color: var(--accent);
+    font-family: var(--fonte-titulo);
+    text-transform: capitalize;
+}
+
+.pagina-admin #listaanimais p {
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* selo Adotado / Disponível */
+.pagina-admin #listaanimais .status {
+    width: fit-content;
+    padding: 4px 14px;
+    border-radius: 999px;
+    color: var(--cream);
+    font-weight: 800;
+}
+
+.pagina-admin #listaanimais .disponivel {
+    background: var(--mint);
+}
+
+.pagina-admin #listaanimais .adotado {
+    background: var(--butter);
+}
+
+.pagina-admin .botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.pagina-admin #grafico {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 24px;
+}
+
+/* ---------- botões ---------- */
+
+.pagina-admin #painel button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--primary);
+    color: var(--on-primary);
+    font-weight: 800;
+    box-shadow: 0 4px 0 var(--primary-dark);
+}
+
+.pagina-admin #painel button:hover {
+    background: var(--accent2);
+    color: var(--on-accent2);
+}
+
+/* filtros: botões "vazados" para não competir com os de ação */
+.pagina-admin .botoes button {
+    background: var(--surface2);
+    border: 2px solid var(--border);
+    color: var(--cream);
+    box-shadow: none;
+}
+
+.pagina-admin .botoes button:hover {
+    background: var(--soft);
+    color: var(--accent);
+}
+
+.pagina-admin #listaanimais .excluir {
+    background: var(--perigo);
+    color: #fff;
+    box-shadow: 0 4px 0 #9d2c40;
+}
+
+.pagina-admin #listaanimais .excluir:hover {
+    background: #b02f45;
+}
+
+.pagina-admin button:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.pagina-admin>footer {
+    padding: 20px;
+    background: var(--rodape);
+    border-radius: 32px 32px 0 0;
+    text-align: center;
+}
+
+.pagina-admin>footer p {
+    margin: 0;
+    color: #f3dfd3;
+}
+
+@media (max-width: 600px) {
+    .pagina-admin header>p {
+        display: none;
+    }
+
+    .pagina-admin main>section {
+        padding: 20px;
+    }
+
+    .pagina-admin .botoes {
+        flex-direction: column;
+    }
+}
