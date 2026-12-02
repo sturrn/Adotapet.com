@@ -1,48 +1,85 @@
-# 🐾 Audota.Miau
+# 🐾 Adota Pet.com — Audota.Miau
 
-Uma plataforma web desenvolvida para facilitar o processo de adoção responsável de animais, aproximando pessoas interessadas em adotar de pets que procuram um novo lar.
-O projeto apresenta uma interface intuitiva e acolhedora, permitindo conhecer os animais disponíveis, consultar informações sobre adoção e entrar em contato para demonstrar interesse.
+**Um lar pode mudar tudo.** ❤️
 
-## Sobre o projeto
-O Adota Pet.com foi desenvolvido com o objetivo de incentivar a adoção responsável e tornar a busca por um novo companheiro mais acessível.
-A plataforma reúne informações sobre os animais disponíveis para adoção, apresenta conteúdos educativos e oferece canais de comunicação para facilitar o contato entre interessados e responsáveis pelos animais.
-Além disso, conta com recursos interativos que tornam a navegação mais dinâmica e aproximam os usuários da proposta do projeto.
+O Audota.Miau é uma plataforma web desenvolvida para incentivar a adoção responsável de cães e gatos, conectando pessoas interessadas em adotar com responsáveis que desejam encontrar um novo lar para seus animais.
 
-##  Funcionalidades
+A plataforma oferece recursos para cadastro de usuários, publicação e pesquisa de animais, gerenciamento de perfis e comunicação entre interessados e responsáveis.
 
-### Página inicial
+🌐 **Acesse o projeto:** https://adotapet-com.onrender.com/
+
+## 🐶 Sobre o projeto
+
+O Adota Pet.com nasceu com a proposta de utilizar a tecnologia como ferramenta de conscientização e incentivo à adoção responsável.
+
+Por meio de uma interface intuitiva e acolhedora, os usuários podem conhecer animais disponíveis, visualizar suas características, consultar informações sobre sua história e localização e entrar em contato com seus responsáveis.
+
+Além da experiência voltada aos visitantes, o sistema possui funcionalidades para usuários cadastrados e uma área administrativa para gerenciamento da plataforma.
+
+## 🚀 Funcionalidades
+
+### 🏠 Página inicial
 - Apresentação da plataforma e sua proposta.
-- Conteúdos voltados à conscientização sobre adoção responsável.
-- Destaques de animais disponíveis.
-- Navegação intuitiva entre as páginas.
+- Destaque para animais adicionados recentemente.
+- Carrossel de animais.
+- Acesso rápido à pesquisa e à adoção.
+- Alternância entre tema claro e escuro.
 
-### Catálogo de animais
-- Exibição dos animais disponíveis para adoção.
-- Apresentação de fotos e informações dos pets.
-- Organização dos animais para facilitar a busca.
-- Acesso às informações de interesse para adoção.
+### ℹ️ Sobre nós
+- Apresentação do projeto.
+- Explicação dos objetivos e da missão da plataforma.
+- Conteúdos sobre adoção responsável e bem-estar animal.
 
-### Processo de adoção
-- Informações sobre como funciona a adoção.
-- Orientações para interessados.
-- Canal de contato para demonstrar interesse em um animal.
+### 🐕 Página de animais
+- Catálogo de animais disponíveis para adoção.
+- Pesquisa para facilitar a localização de pets.
+- Exibição de informações individuais.
+- Acesso aos perfis dos animais.
+- Opção de cadastro de novos animais para usuários.
 
-### Integração com WhatsApp
-- Botões de contato para facilitar a comunicação.
-- Redirecionamento para conversas pelo WhatsApp.
-- Envio de informações relacionadas ao interesse em adoção.
+### 👤 Cadastro e autenticação
+- Cadastro de novos usuários.
+- Formulário de registro com nome, e-mail, telefone e senha.
+- Confirmação de senha.
+- Login e acesso à conta.
+- Área de perfil individual.
 
-### PetBot
-- Interface de assistente virtual.
-- Conversação por meio de mensagens em formato de chat.
-- Interação para auxiliar os visitantes durante a navegação.
+### 📋 Meu perfil
+- Visualização das informações da conta.
+- Atualização do telefone de contato.
+- Resumo da quantidade de animais cadastrados.
+- Gerenciamento das publicações do usuário.
+- Acesso ao cadastro de novos animais.
+- Opção de sair da conta.
 
-### Responsividade
-- Layout adaptável para computadores, tablets e celulares.
-- Interface intuitiva e acessível.
-- Organização dos elementos para diferentes tamanhos de tela.
+### 🐾 Cadastro de animais
+- Publicação de animais disponíveis para adoção.
+- Inclusão de informações e características dos pets.
+- Divulgação para pessoas interessadas em adotar.
 
-## Tecnologias utilizadas
+### 🔐 Painel administrativo
+- Área administrativa com autenticação.
+- Acesso restrito ao administrador.
+- Gerenciamento da plataforma e dos animais cadastrados.
+
+### 🤖 AuAu Bot
+- Assistente virtual integrado à plataforma.
+- Interface de conversação por mensagens.
+- Recurso de interação para auxiliar os visitantes.
+
+### 📖 Informações e orientações
+- Página explicativa sobre como funciona o processo de adoção.
+- Orientações para encontrar e conhecer os animais.
+- Informações sobre adoção responsável.
+- Termos de uso da plataforma.
+
+### 📱 Responsividade
+- Interface adaptável para diferentes dispositivos.
+- Navegação simplificada.
+- Organização visual para computadores, tablets e celulares.
+- Experiência de uso intuitiva.
+
+## 🛠️ Tecnologias utilizadas
 
 - HTML5
 - CSS3
@@ -50,26 +87,33 @@ Além disso, conta com recursos interativos que tornam a navegação mais dinâm
 - Node.js
 - Express.js
 
-## Objetivo do desenvolvimento
+## ☁️ Hospedagem
 
-O Adota Pet.com foi desenvolvido como um projeto de aplicação prática de conhecimentos em desenvolvimento web, unindo tecnologia e conscientização social.
+O projeto está publicado utilizando a plataforma Render, com repositório integrado ao GitHub.
+
+🔗 **Projeto online:** https://adotapet-com.onrender.com/
+
+## 🎯 Objetivo do desenvolvimento
+
+O Adota Pet.com foi desenvolvido com o propósito de aplicar conhecimentos de desenvolvimento web na construção de uma plataforma funcional, unindo tecnologia, organização de informações e responsabilidade social.
 
 Durante o desenvolvimento, foram trabalhados conceitos como:
 
-- Estruturação de páginas com HTML.
-- Estilização e responsividade com CSS.
+- Desenvolvimento de interfaces com HTML e CSS.
 - Manipulação do DOM com JavaScript.
-- Desenvolvimento de interfaces interativas.
-- Criação de servidor utilizando Node.js e Express.
-- Integração com serviços externos por meio de links.
-- Desenvolvimento de interfaces de conversação.
-- Organização e estruturação de projetos web.
+- Criação de páginas responsivas.
+- Desenvolvimento de formulários e validação de dados.
+- Implementação de cadastro e autenticação de usuários.
+- Desenvolvimento de funcionalidades administrativas.
+- Integração entre frontend e backend.
+- Criação de recursos interativos.
+- Organização e gerenciamento de informações.
+- Publicação e hospedagem de aplicações web.
 
-##  Propósito
+## 💚 Nossa missão
 
-Acreditamos que a adoção responsável pode transformar vidas. O Adota Pet.com busca utilizar a tecnologia como ferramenta para aproximar animais de pessoas dispostas a oferecer cuidado, carinho e um lar.
+Acreditamos que todo animal merece uma oportunidade de encontrar um lar seguro, cheio de carinho e cuidado.
 
+O Audota.Miau busca tornar essa conexão mais acessível, oferecendo um espaço para divulgar animais, aproximar pessoas e incentivar escolhas conscientes.
 
-**Adota Pet.com** 
-
-Tecnologia e conscientização a favor da adoção responsável.
+**Adota Pet.com — Conectando pessoas e animais que precisam de um lar cheio de amor.** 🐾
